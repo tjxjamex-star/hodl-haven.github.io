@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HODL Haven - Crypto Freedom</title>
+  <style>
+    body { 
+      margin:0; 
+      font-family: Arial, sans-serif; 
+      background:#0f0f1a; 
+      color:#e0e0ff; 
+      line-height:1.6; 
+    }
+    header { 
+      background:#1a1a2e; 
+      padding:2rem; 
+      text-align:center; 
+    }
+    h1 { 
+      margin:0; 
+      font-size:2.5rem; 
+      color:#00ffcc; 
+    }
+    section { 
+      max-width:900px; 
+      margin:2rem auto; 
+      padding:1.5rem; 
+      background:#1e1e38; 
+      border-radius:12px; 
+    }
+    h2 { 
+      color:#66ffff; 
+      border-bottom:2px solid #00ffcc; 
+      padding-bottom:0.5rem; 
+    }
+    ul { 
+      list-style:none; 
+      padding:0; 
+    }
+    li { 
+      margin:1rem 0; 
+      font-size:1.05rem;
+    }
+    a { 
+      color:#00ffcc; 
+      text-decoration:none; 
+      font-weight:bold; 
+    }
+    a:hover { 
+      color:#66ffff; 
+    }
+    .why { 
+      font-style:italic; 
+      color:#aaaaff; 
+      margin-bottom:1rem; 
+    }
+    footer { 
+      text-align:center; 
+      padding:1.5rem; 
+      background:#1a1a2e; 
+      font-size:0.9rem; 
+      margin-top:2rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>HODL Haven</h1>
+  <p>Self-custody central — Ditch Coinbase. Your keys, your coins. No suits allowed.</p>
+</header>
+
+<!-- Live Top 10 Crypto Prices -->
+<section id="prices">
+  <h2>Live Top 10 Crypto Prices</h2>
+  <script defer src="https://www.livecoinwatch.com/static/lcw-widget.js"></script>
+  <div class="livecoinwatch-widget-3" 
+       lcw-base="USD" 
+       lcw-d-head="true" 
+       lcw-d-name="true" 
+       lcw-d-code="true" 
+       lcw-d-icon="true" 
+       lcw-d-price="true" 
+       lcw-d-change="true" 
+       lcw-color-tx="#e0e0ff" 
+       lcw-color-bg="#1e1e38" 
+       lcw-border-w="1"
+       style="max-width:900px; margin:auto; border-radius:8px;">
+  </div>
+</section>
+
+<section id="wallets">
+  <h2
